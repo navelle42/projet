@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foody - Restaurant Gastronomique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">F<span>oody</span></a>
+        <button class="menu-toggle" id="menuToggle">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="nav-btn">Réserver</button></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>Mangez à votre faim, un resto de luxe sans luxe</h1>
+            <p>Découvrez des plats délicieux, préparés avec des ingrédients frais et locaux. Laissez-vous tenter par une expérience gustative unique !</p>
+            <button class="hero-btn">Découvrir notre menu <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="about" id="apropos">
+        <div class="section-title">
+            <h2>À propos de nous</h2>
+            <p>Découvrez notre histoire et notre passion pour la cuisine</p>
+        </div>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Notre restaurant">
+            </div>
+            <div class="about-content">
+                <h3>Que faisons-nous de spécial dans nos restaurants ?</h3>
+                <p>Nous associons tradition et modernité pour offrir des plats raffinés et authentiques. Notre équipe de chefs passionnés sélectionne soigneusement chaque ingrédient pour garantir une expérience culinaire exceptionnelle.</p>
+                <p>Depuis plus de 15 ans, nous partageons notre amour de la gastronomie avec nos clients, en créant des plats qui racontent une histoire et éveillent les sens.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div>
+                            <h4>Ingrédients frais</h4>
+                            <p>Produits locaux et de saison</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div>
+                            <h4>Cuisine créative</h4>
+                            <p>Recettes innovantes et traditionnelles</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4>Passionné</h4>
+                            <p>Une équipe dévouée à votre satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <h4>Reconnu</h4>
+                            <p>Prix et distinctions culinaires</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu-section" id="menu">
+        <div class="section-title">
+            <h2>Notre Menu</h2>
+            <p>Découvrez nos spécialités culinaires préparées avec passion</p>
+        </div>
+        
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">Tout voir</button>
+            <button class="filter-btn" data-filter="entrees">🍤 Entrées</button>
+            <button class="filter-btn" data-filter="plats">🍝 Plats</button>
+            <button class="filter-btn" data-filter="desserts">🍰 Desserts</button>
+            <button class="filter-btn" data-filter="boissons">🥤 Boissons</button>
+        </div>
+        
+        <div class="menu-grid">
+            <!-- Entrée 1 -->
+            <div class="menu-item" data-category="entrees">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80" alt="Salade méditerranéenne">
+                    <div class="menu-badge">Nouveau</div>
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Salade méditerranéenne</h3>
+                        <span class="menu-item-price">12€</span>
+                    </div>
+                    <p class="menu-item-desc">Salade fraîche avec tomates, concombres, olives, feta et vinaigrette maison</p>
+                    <div class="menu-item-tags">
+                        <span class="tag vegetarian">Végétarien</span>
+                        <span class="tag healthy">Healthy</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Entrée 2 -->
+            <div class="menu-item" data-category="entrees">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Soupe à l'oignon">
+                    <div class="menu-badge popular">Populaire</div>
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Soupe à l'oignon gratinée</h3>
+                        <span class="menu-item-price">9€</span>
+                    </div>
+                    <p class="menu-item-desc">Soupe traditionnelle française avec oignons caramélisés et fromage fondu</p>
+                    <div class="menu-item-tags">
+                        <span class="tag classique">Classique</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Plat principal 1 -->
+            <div class="menu-item" data-category="plats">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1981&q=80" alt="Steak frites">
+                    <div class="menu-badge chef">Chef</div>
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Steak frites maison</h3>
+                        <span class="menu-item-price">24€</span>
+                    </div>
+                    <p class="menu-item-desc">Entrecôte de bœuf charolaise, frites croustillantes et sauce au choix</p>
+                    <div class="menu-item-tags">
+                        <span class="tag populaire">Populaire</span>
+                        <span class="tag viande">Viande</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Plat principal 2 -->
+            <div class="menu-item" data-category="plats">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Pâtes carbonara">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Pâtes carbonara</h3>
+                        <span class="menu-item-price">18€</span>
+                    </div>
+                    <p class="menu-item-desc">Spaghettis frais avec sauce crémeuse, lardons et parmesan</p>
+                    <div class="menu-item-tags">
+                        <span class="tag classique">Classique</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Dessert 1 -->
+            <div class="menu-item" data-category="desserts">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Fondant au chocolat">
+                    <div class="menu-badge popular">Populaire</div>
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Fondant au chocolat</h3>
+                        <span class="menu-item-price">8€</span>
+                    </div>
+                    <p class="menu-item-desc">Gâteau moelleux avec cœur coulant et glace vanille maison</p>
+                    <div class="menu-item-tags">
+                        <span class="tag chocolat">Chocolat</span>
+                        <span class="tag maison">Maison</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Dessert 2 -->
+            <div class="menu-item" data-category="desserts">
+                <div class="menu-item-img">
+                    <img src="https://images.unsplash.com/photo-1623334044303-241021148842?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Tarte aux pommes">
+                </div>
+                <div class="menu-item-content">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title">Tarte fine aux pommes</h3>
+                        <span class="menu-item-price">7€</span>
+                    </div>
+                    <p class="menu-item-desc">Tarte croustillante avec pommes caramélisées et cannelle</p>
+                    <div class="menu-item-tags">
+                        <span class="tag fruit">Fruité</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-plus"></i>
+                        Ajouter
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Menu mobile spécial -->
+        <div class="mobile-menu-cta">
+            <div class="cta-content">
+                <h3>📱 Commandez facilement</h3>
+                <p>Téléchargez notre appli pour commander en un clic !</p>
+                <div class="cta-buttons">
+                    <button class="app-btn">
+                        <i class="fab fa-apple"></i>
+                        <span>App Store</span>
+                    </button>
+                    <button class="app-btn">
+                        <i class="fab fa-google-play"></i>
+                        <span>Play Store</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2>Contactez-nous</h2>
+            <p>N'hésitez pas à nous contacter pour toute question ou réservation</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Prenez contact</h3>
+                <p>Nous sommes à votre disposition pour répondre à toutes vos questions et prendre vos réservations.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>123 Rue Gourmande, 75001 Paris</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@foody-restaurant.fr</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lun-Sam: 11h-23h | Dim: 11h-17h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Sujet">
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" placeholder="Votre message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Foody Restaurant</h4>
+                <p>Un restaurant où la passion de la cuisine rencontre l'excellence du service. Découvrez une expérience culinaire unique dans une ambiance chaleureuse.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Liens rapides</h4>
+                <ul class="footer-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Réservations</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Rue Gourmande, Paris</li>
+                    <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                    <li><i class="fas fa-envelope"></i> contact@foody-restaurant.fr</li>
+                    <li><i class="fas fa-clock"></i> Lun-Sam: 11h-23h</li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p>Abonnez-vous à notre newsletter pour recevoir nos offres spéciales et actualités.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Votre email" required>
+                    </div>
+                    <button type="submit" class="submit-btn">S'abonner</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 Foody Restaurant. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
